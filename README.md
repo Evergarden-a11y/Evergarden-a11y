@@ -19,7 +19,7 @@
 
 ```bash
 root@kali:~$ whoami
-> Cybersecurity enthusiast & software engineer dari null
+> Cybersecurity enthusiast & software engineer dari -----------
 
 root@kali:~$ cat mission.txt
 > Membangun software yang aman, dan menguji keamanannya sebelum orang lain melakukannya.
